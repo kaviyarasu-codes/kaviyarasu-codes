@@ -4,7 +4,7 @@
 
 I build websites, web apps and Android apps — and ship them live.
 
-- 📱 **Agnisiragu** — news platform I built solo: reader app on [Google Play](https://play.google.com/store/apps/details?id=com.agnisiragu.reader), reporter app, NestJS + Prisma API, React admin panel and Next.js website ([agnisiragu.com](https://agnisiragu.com))
+- 📱 **Agnisiragu** — news platform, built as developer at The Shine: reader app on [Google Play](https://play.google.com/store/apps/details?id=com.agnisiragu.reader), reporter app, NestJS + Prisma API, React admin panel and Next.js website ([agnisiragu.com](https://agnisiragu.com))
 - 🎟️ **TicketsRaja** — event ticketing marketplace (Next.js · NestJS · PostgreSQL) — *in development*
 - 🧾 **GST billing platform** — in-house invoicing & business management — *in development*
 - 🌐 Client websites, landing pages and deployments on Hostinger, Vercel and Cloudflare Pages
